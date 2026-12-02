@@ -8,7 +8,10 @@ studied game are included: every table in
 behaviour and rebuilt as estate-authored data and Rust systems, with
 estate-original placeholder content only.
 
-## What the crate models
+<div align="center">
+
+<details>
+<summary><strong>What the crate models</strong></summary>
 
 - Two layered per-girl state machines carried as data tables over the
   measured vocabularies: the 6-transition reaction graph and the
@@ -26,20 +29,29 @@ estate-original placeholder content only.
   stationary cashier), validated at load; unknown spellings, fields,
   or row counts are typed refusals.
 
-## Dual-target law
+</details>
+
+<details>
+<summary><strong>Dual-target law</strong></summary>
 
 The remake programme ships every title on native Linux **and** Android
 from this one crate plus its data file. Platform shells bind to the
 crate; the systems and data live here only.
 
-## Determinism
+</details>
+
+<details>
+<summary><strong>Determinism</strong></summary>
 
 Sessions are deterministic: a fixed input stream replays to a fixed
 trajectory hash (FNV-1a 64 over per-step state words). The fixture is
 exercised by the test suite, and the same hash must match on Linux and
 Android (the programme's S7 gate).
 
-## Build and test
+</details>
+
+<details>
+<summary><strong>Build and test</strong></summary>
 
 ```sh
 cargo build
@@ -47,8 +59,15 @@ cargo test
 cargo run --bin timestop-smoke   # scripted cycle; prints the smoke line
 ```
 
-## License
+</details>
+
+<details>
+<summary><strong>License</strong></summary>
 
 BSD 2-Clause. See `LICENSE`. The studied game remains the property of
 its respective developer; this repository is an independent
 reimplementation of measured behaviour.
+
+</details>
+
+</div>
